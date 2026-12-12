@@ -3,7 +3,8 @@ export class Person {
   //private adress: string;
 
   constructor(
-    public name: string,
+    public firstName: string,
+    public lastName: string,
     private address: string,
   ) {}
 }
@@ -31,7 +32,7 @@ export class Hero {
   }
 }
 
-const Tony = new Person("Tony", "New York");
+const Tony = new Person("Tony", "Stark", "New York");
 
 const ironman = new Hero("Ironman", 45, "Tony", Tony);
 
